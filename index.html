@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#83c647">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Snacky Dash">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Snacky Dash</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/ui/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/ui/app-icon-192.png">
+  <link rel="preload" href="./assets/fonts/LuckiestGuy-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="./assets/fonts/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./src/ui/style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- SPLASH SCREEN -->
+    <section id="splash" class="screen">
+      <div class="splash-inner">
+
+        <div class="splash-progress-wrap">
+          <div class="splash-bar"><i id="splash-fill"></i></div>
+          <span id="splash-status">Loading…</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOME SCREEN (Snacky Dash Studio Architecture) -->
+    <section id="screen-home" class="screen" hidden>
+      <header class="wallet-bar">
+        <button id="btn-profile" class="profile-portrait" type="button" aria-label="Player profile"><img id="home-avatar-img" src="./assets/ui/avatars/06.webp" alt=""></button>
+        <button id="btn-coins-pill" class="res-pill res-pill-coins" type="button" title="Shop Coins">
+          <span class="res-ico svg-slot" data-svg="coin"></span>
+          <span class="res-plus">+</span>
+          <b id="home-coins">500</b>
+        </button>
+        <button id="btn-lives-pill" class="res-pill res-pill-lives" type="button" title="Lives">
+          <span class="res-ico res-ico-heart">
+            <span class="svg-slot" data-svg="heart"></span>
+            <b id="home-lives">5</b>
+          </span>
+          <span id="home-lives-plus" class="res-plus">+</span>
+          <small id="home-regen">FULL</small>
+        </button>
+        <button id="home-settings" class="orb-btn orb-purple svg-slot" data-svg="settings" type="button" aria-label="Settings"></button>
+      </header>
+
+      <!-- Floating Left Event Rail — strictly 2 widgets (Weekly Adventure + Jungle Heist) -->
+      <div class="home-side-rail home-side-rail-left">
+        <button id="btn-weekly" class="side-event-btn" type="button">
+          <span class="side-claim-badge" id="weekly-claim-badge" hidden>0</span>
+          <span class="side-event-ico"><img src="./assets/ui/popup/weekly-icon.webp" alt=""></span>
+          <span class="side-event-pill side-pill-purple" id="weekly-pill-lbl">LEVEL 15</span>
+        </button>
+        <button id="btn-lava" class="side-event-btn" type="button">
+          <span class="side-event-ico"><img src="./assets/ui/popup/heist-icon.webp" alt=""></span>
+          <span class="side-event-pill side-pill-purple" id="heist-pill-lbl">LEVEL 35</span>
+        </button>
+      </div>
+
+      <!-- Floating Right Offer Rail — strictly 2 widgets (Starter Pack + No Ads) -->
+      <div class="home-side-rail home-side-rail-right">
+        <button id="btn-offer" class="side-event-btn side-offer-btn" type="button">
+          <span class="side-event-ico side-apple-ico"><img src="./assets/ui/starter-apple.webp" alt=""></span>
+          <span class="side-event-pill side-pill-timer" id="offer-pill-lbl"><i class="pill-clock-ico svg-slot" data-svg="clockBadge"></i><span id="offer-timer-val">08:43:50</span></span>
+        </button>
+        <button id="btn-noads" class="side-event-btn" type="button">
+          <span class="side-event-ico"><img src="./assets/ui/popup/noads-icon.webp" alt=""></span>
+          <span class="side-event-pill side-pill-purple">NO ADS</span>
+        </button>
+      </div>
+
+      <div id="home-toast" class="home-toast" role="status" hidden></div>
+
+      <div class="home-bottom">
+        <!-- Signature Snacky Dash Chamfered Play Button with Mounted Streak Tab -->
+        <div class="play-cta-shell">
+          <button class="play-streak-tab" id="home-streak" aria-label="Win streak" type="button" hidden>
+            <span class="streak-flame-ico">🔥</span>
+            <span><b id="home-streak-val">0/5</b></span>
+          </button>
+          <button id="btn-play" class="cta-btn cta-play" type="button">
+            <span class="cta-main" id="btn-play-label">Level 1</span>
+          </button>
+        </div>
+
+        <!-- Bottom 3-Tab Casual Nav Dock -->
+        <nav class="home-nav" aria-label="Main navigation">
+          <button id="btn-shop" class="nav-tab" type="button">
+            <span class="nav-ico svg-slot" data-svg="shop"></span>
+            <span class="nav-lbl">SHOP</span>
+          </button>
+          <button id="btn-nav-home" class="nav-tab active" type="button">
+            <span class="nav-ico svg-slot" data-svg="home"></span>
+            <span class="nav-lbl">HOME</span>
+          </button>
+          <button id="btn-levels" class="nav-tab nav-tab-locked" type="button" aria-label="Locked feature">
+            <span class="nav-ico"><img src="./assets/ui/nav-lock.webp" alt=""></span>
+            <span class="nav-lbl">LOCKED</span>
+          </button>
+        </nav>
+
+      </div>
+    </section>
+
+    <!-- FULL STOREFRONT SHOP SCREEN (Shares Bottom 3-Tab Nav with Home, D1-D3) -->
+    <section id="screen-shop" class="screen" hidden>
+      <div id="shop-screen-host" class="sd-shop-host"></div>
+      <div id="shop-toast" class="home-toast shop-toast" role="status" hidden></div>
+      <nav class="home-nav shop-bottom-nav" aria-label="Main navigation">
+        <button id="btn-shop-tab-shop" class="nav-tab active" type="button">
+          <span class="nav-ico svg-slot" data-svg="shop"></span>
+          <span class="nav-lbl">SHOP</span>
+        </button>
+        <button id="btn-shop-tab-home" class="nav-tab" type="button">
+          <span class="nav-ico svg-slot" data-svg="home"></span>
+          <span class="nav-lbl">HOME</span>
+        </button>
+        <button id="btn-shop-tab-lock" class="nav-tab nav-tab-locked" type="button" aria-label="Locked feature">
+          <span class="nav-ico"><img src="./assets/ui/nav-lock.webp" alt=""></span>
+          <span class="nav-lbl">LOCKED</span>
+        </button>
+      </nav>
+    </section>
+
+    <!-- GAMEPLAY SCREEN (Snacky Dash HUD + Green Booster Dock) -->
+    <section id="screen-play" class="screen" hidden>
+      <div id="wave-ghosts" hidden aria-live="polite"></div>
+      <div id="board-locks" aria-hidden="true"></div>
+      <canvas id="game-canvas" tabindex="0"></canvas>
+
+      <header class="play-hud">
+        <div class="hud-top">
+          <button id="btn-pause" class="orb-btn orb-purple svg-slot" data-svg="settings" type="button" aria-label="Settings & Pause"></button>
+
+          <div class="hud-progress-shell">
+            <div class="hud-notch">
+              <span id="hud-level" class="hud-lv">LEVEL 1</span>
+              <span class="hud-sep">·</span>
+              <span id="hud-wave" class="hud-wave">W1/1</span>
+            </div>
+            <div class="hud-bar-wrap">
+              <img class="hud-end-badge hud-end-left" src="./assets/ui/progress-head.webp" alt="">
+              <div class="hud-bar-track">
+                <div id="hud-bar-fill" class="hud-bar-fill"></div>
+                <div id="hud-milestones" class="hud-milestones" aria-hidden="true"></div>
+                <span id="hud-count" class="hud-count">0 / 0</span>
+              </div>
+              <img class="hud-end-badge hud-end-right" src="./assets/ui/fruit-goal.webp" alt="">
+            </div>
+            <div class="hud-sub-row">
+              <button id="forecast-hold" type="button" hidden>Hold · next wave</button>
+              <div id="hud-orders" class="hud-orders" aria-label="Remaining fruit by color"></div>
+              <div id="hud-combo-pill" class="hud-combo-pill" hidden>
+                <img src="./assets/ui/wallet-coin.webp" alt="">
+                <span id="hud-combo-val">+0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Snacky Dash Top Tilted Sky-Blue Target Banner (for Cannon / Tunnel / Extra Dock) -->
+        <div id="target-pill" class="sd-target-banner" hidden>
+          <div class="sd-target-ribbon" id="target-pill-title">BOOSTER</div>
+          <button id="target-pill-cancel" class="sd-close-x sd-close-sm" type="button" aria-label="Cancel">X</button>
+          <div class="sd-target-body" id="target-pill-text">Tap a glowing target on the board!</div>
+          <button id="target-use" class="sd-btn sd-btn-green" type="button" hidden>Use</button>
+        </div>
+      </header>
+
+      <div id="praise-banner" class="praise-banner" hidden></div>
+
+
+      <!-- Level 1 Tutorial Overlay -->
+      <div id="swipe-tutorial" class="swipe-tutorial" hidden>
+        <div class="tut-hand">👆</div>
+        <div class="tut-label" id="tut-label-text">Swipe to collect fruit</div>
+      </div>
+
+      <!-- Bottom Route Controls + Green Rounded Booster Dock -->
+      <footer class="booster-dock">
+        <div id="extra-bar" class="extra-bar" hidden></div>
+        <div class="booster-tray">
+          <div id="booster-bar" class="booster-bar" role="group" aria-label="Boosters. Scroll sideways for more."></div>
+        </div>
+      </footer>
+    </section>
+
+    <div id="coach-layer" hidden><button id="coach-hole" type="button" aria-label="Guided action"></button><img id="coach-pointer" src="./assets/ui/popup/arrow.webp" alt=""><button id="coach-skip" type="button">Skip guide</button></div>
+    <div id="play-toast" class="play-toast" role="status" hidden></div>
+
+    <!-- UNIFIED SNACKY DASH MODAL LAYER -->
+    <div id="modal-backdrop" class="modal-backdrop" hidden>
+      <div id="modal-card" class="modal-card" role="dialog" aria-modal="true"></div>
+      <button id="btn-peek-board" class="peek-board-btn" type="button" hidden>Hold To See The Board</button>
+    </div>
+
+    <!-- SMOOTH SCENE TRANSITION CURTAIN (Snacky Dash Purple Snake Body Loader) -->
+    <div id="scene-curtain" class="scene-curtain" hidden aria-hidden="true">
+      <div class="loader-snake" aria-hidden="true">
+        <div class="loader-seg loader-seg-edge-top"></div>
+        <div class="loader-seg"></div>
+        <div class="loader-seg"></div>
+        <div class="loader-face">
+          <div class="loader-socket">
+            <i></i>
+            <i></i>
+          </div>
+        </div>
+        <div class="loader-seg"></div>
+        <div class="loader-seg loader-seg-text">
+          <strong class="loader-word">LOADING<span class="loader-dot" aria-hidden="true"></span></strong>
+        </div>
+        <div class="loader-seg loader-seg-edge-bot"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.mjs"></script>
+</body>
+</html>

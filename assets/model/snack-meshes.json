@@ -1,0 +1,365 @@
+{
+  "geometries": {
+    "headLower": {
+      "vertices": 719,
+      "vertexOffset": 0,
+      "indices": 2388,
+      "indexOffset": 23008,
+      "materials": [
+        42,
+        43
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 1194
+        },
+        {
+          "slot": 1,
+          "start": 1194,
+          "count": 1194
+        }
+      ],
+      "sourceMeshes": [
+        530,
+        592
+      ]
+    },
+    "headUpper": {
+      "vertices": 496,
+      "vertexOffset": 27784,
+      "indices": 1992,
+      "indexOffset": 43656,
+      "materials": [
+        42,
+        43
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 1056
+        },
+        {
+          "slot": 1,
+          "start": 1056,
+          "count": 936
+        }
+      ],
+      "sourceMeshes": [
+        613,
+        532
+      ]
+    },
+    "Eyes_Open": {
+      "vertices": 150,
+      "vertexOffset": 47640,
+      "indices": 474,
+      "indexOffset": 52440,
+      "materials": [
+        41,
+        42
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 252
+        },
+        {
+          "slot": 1,
+          "start": 252,
+          "count": 222
+        }
+      ],
+      "sourceMeshes": [
+        525,
+        601,
+        611,
+        611
+      ]
+    },
+    "Eyes_Stunned": {
+      "vertices": 384,
+      "vertexOffset": 53388,
+      "indices": 888,
+      "indexOffset": 65676,
+      "materials": [
+        41,
+        44
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 276
+        },
+        {
+          "slot": 1,
+          "start": 276,
+          "count": 612
+        }
+      ],
+      "sourceMeshes": [
+        580,
+        554,
+        545,
+        545
+      ]
+    },
+    "Eyes_StarPower": {
+      "vertices": 534,
+      "vertexOffset": 67452,
+      "indices": 2262,
+      "indexOffset": 84540,
+      "materials": [
+        40,
+        42
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 2040
+        },
+        {
+          "slot": 1,
+          "start": 2040,
+          "count": 222
+        }
+      ],
+      "sourceMeshes": [
+        120,
+        120,
+        611,
+        611
+      ]
+    },
+    "Eyes_Closed": {
+      "vertices": 40,
+      "vertexOffset": 89064,
+      "indices": 60,
+      "indexOffset": 90344,
+      "materials": [
+        41
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 60
+        }
+      ],
+      "sourceMeshes": [
+        543,
+        572
+      ]
+    },
+    "tail": {
+      "vertices": 638,
+      "vertexOffset": 90464,
+      "indices": 1278,
+      "indexOffset": 110880,
+      "materials": [
+        42,
+        43
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 666
+        },
+        {
+          "slot": 1,
+          "start": 666,
+          "count": 612
+        }
+      ],
+      "sourceMeshes": [
+        591,
+        608
+      ]
+    },
+    "a": {
+      "vertices": 747,
+      "vertexOffset": 113436,
+      "indices": 3930,
+      "indexOffset": 137340,
+      "materials": [
+        30
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 3930
+        }
+      ],
+      "sourceMeshes": [
+        540
+      ]
+    },
+    "c": {
+      "vertices": 387,
+      "vertexOffset": 145200,
+      "indices": 1518,
+      "indexOffset": 157584,
+      "materials": [
+        26
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 1518
+        }
+      ],
+      "sourceMeshes": [
+        620
+      ]
+    },
+    "b": {
+      "vertices": 199,
+      "vertexOffset": 160620,
+      "indices": 930,
+      "indexOffset": 166988,
+      "materials": [
+        27
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 930
+        }
+      ],
+      "sourceMeshes": [
+        574
+      ]
+    },
+    "e": {
+      "vertices": 171,
+      "vertexOffset": 168848,
+      "indices": 924,
+      "indexOffset": 174320,
+      "materials": [
+        29
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 924
+        }
+      ],
+      "sourceMeshes": [
+        622
+      ]
+    },
+    "d": {
+      "vertices": 303,
+      "vertexOffset": 176168,
+      "indices": 1458,
+      "indexOffset": 185864,
+      "materials": [
+        25
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 1458
+        }
+      ],
+      "sourceMeshes": [
+        544
+      ]
+    },
+    "f": {
+      "vertices": 266,
+      "vertexOffset": 188780,
+      "indices": 1254,
+      "indexOffset": 197292,
+      "materials": [
+        28
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 1254
+        }
+      ],
+      "sourceMeshes": [
+        547
+      ]
+    },
+    "g": {
+      "vertices": 387,
+      "vertexOffset": 199800,
+      "indices": 1518,
+      "indexOffset": 212184,
+      "materials": [
+        26
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 1518
+        }
+      ],
+      "sourceMeshes": [
+        620
+      ]
+    }
+  },
+  "materials": {
+    "42": {
+      "name": "MAT_SnakeVO",
+      "image": "Tex_SnakeVO2_BaseColor.webp"
+    },
+    "43": {
+      "name": "MAT_SnakeVOOutline",
+      "color": "#460c82"
+    },
+    "41": {
+      "name": "MAT_Snake",
+      "image": "Tex_Snake_BaseColor.webp"
+    },
+    "44": {
+      "name": "MAT_Snake_BlackEye",
+      "color": "#0e1114"
+    },
+    "40": {
+      "name": "MAT_MegaStar_SnakeEyes",
+      "image": "Mesh_PowerUp_StarV2_BaseMap.webp"
+    },
+    "30": {
+      "name": "MAT_Raspberry",
+      "image": "Tex_Fruits_RaspberryV2_BaseColor.webp"
+    },
+    "26": {
+      "name": "MAT_Blueberry",
+      "image": "Tex_Fruits_Blueberry_VO.webp"
+    },
+    "27": {
+      "name": "MAT_Lemon",
+      "image": "Tex_Fruits_Lemon_VO.webp"
+    },
+    "29": {
+      "name": "MAT_Peach",
+      "image": "Tex_Fruits_Peach_VO.webp"
+    },
+    "25": {
+      "name": "MAT_Apple",
+      "image": "Tex_Fruits_AppleV2_BaseColor.webp"
+    },
+    "28": {
+      "name": "MAT_Orange",
+      "image": "Tex_Fruits_Orange_VO.webp"
+    }
+  }
+}

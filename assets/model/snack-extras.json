@@ -1,0 +1,86 @@
+{
+  "geometries": {
+    "Eyes_Judgy": {
+      "vertices": 88,
+      "vertexOffset": 0,
+      "indices": 180,
+      "indexOffset": 2816,
+      "materials": [
+        41
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 180
+        }
+      ]
+    },
+    "Eyes_Sad": {
+      "vertices": 112,
+      "vertexOffset": 3176,
+      "indices": 492,
+      "indexOffset": 6760,
+      "materials": [
+        41
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 492
+        }
+      ]
+    },
+    "Eyes_Sleepy": {
+      "vertices": 124,
+      "vertexOffset": 7744,
+      "indices": 468,
+      "indexOffset": 11712,
+      "materials": [
+        41
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 468
+        }
+      ]
+    },
+    "Tongue": {
+      "vertices": 65,
+      "vertexOffset": 12648,
+      "indices": 111,
+      "indexOffset": 14728,
+      "materials": [
+        45
+      ],
+      "groups": [
+        {
+          "slot": 0,
+          "start": 0,
+          "count": 111
+        }
+      ]
+    }
+  },
+  "materials": {
+    "41": {
+      "name": "MAT_Snake",
+      "image": "Tex_Snake_BaseColor.webp"
+    },
+    "42": {
+      "name": "MAT_SnakeVO",
+      "image": "Tex_SnakeVO2_BaseColor.webp"
+    },
+    "44": {
+      "name": "MAT_Snake_BlackEye",
+      "color": "#0e1114"
+    },
+    "45": {
+      "name": "MAT_Snake_Tongue",
+      "color": "#ea46ad"
+    }
+  }
+}

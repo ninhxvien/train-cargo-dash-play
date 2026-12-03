@@ -1,0 +1,364 @@
+{
+  "offers": [
+    {
+      "name": "PO3-Golden Harvest Live",
+      "campaign": "PO3-High",
+      "trigger": "HomepageLevelWin, HomepageLevelLoss",
+      "tags": "minLevel(54), slotID(PO3), priority(85)",
+      "window": "2026-06-08T00:00:00Z | 2091-07-17T23:59:59.999Z",
+      "limits": "capping=4; frequency=7; day(raw)=[2, 5, 0]",
+      "sku": "com.b2p.gobbledash2.snackydash_offer_19.99",
+      "reward": "Coin ×20000 · Tunnel ×4 · FruitCannon ×4 · Shuffle ×4 · Shrink ×4 · InfinityLife ×10800 · NoAds ×1"
+    },
+    {
+      "name": "Season Pass - Paid Live",
+      "campaign": "Battle Pass Premium Track n2",
+      "trigger": "MainMenu",
+      "tags": "sp_premium, sp_season:june",
+      "window": "2026-07-27T00:00:00Z | 2027-08-09T23:59:59.999Z",
+      "limits": "capping=999; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "—",
+      "reward": "20 mốc (xem Pass)"
+    },
+    {
+      "name": "Special Offer EGP",
+      "campaign": "EGP Offer",
+      "trigger": "LevelLoseNormal, LevelLoseSuperHard, LevelLoseHard",
+      "tags": "slotID(EGPOffer), priority(50)",
+      "window": "2026-05-13T00:00:00Z | 2091-05-11T23:59:59.999Z",
+      "limits": "capping=999; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "com.b2p.gobbledash2.no_egp_offer",
+      "reward": "Coin ×1500 · InfinityLife ×1800 · Tunnel ×1 · FruitCannon ×1 · Shuffle ×1 · Shrink ×1"
+    },
+    {
+      "name": "OoC #3 (Booster Pop-up)",
+      "campaign": "Out Of Coins",
+      "trigger": "BuyBoosterOutOfCoins",
+      "tags": "slotID(OOC)",
+      "window": "2026-06-11T00:00:00Z | 2091-05-16T23:59:59.999Z",
+      "limits": "capping=999; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "—",
+      "reward": "Small: com.b2p.gobbledash2.ooc3_6000coin_9.99 · Coin ×6000 / Medium: com.b2p.gobbledash2.ooc4_9500coin_12.99 · Coin ×9500 / Large: com.b2p.gobbledash2.ooc5_21000coin_19.99 · Coin ×21000"
+    },
+    {
+      "name": "Season Pass - Paid October 2",
+      "campaign": "Battle Pass Premium Track",
+      "trigger": "MainMenu",
+      "tags": "sp_premium, sp_season:oct2",
+      "window": "2026-10-12T00:00:00Z | 2027-09-27T23:59:59.999Z",
+      "limits": "capping=999; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "—",
+      "reward": "20 mốc (xem Pass)"
+    },
+    {
+      "name": "Season Pass - Paid August 2",
+      "campaign": "Battle Pass Premium Track",
+      "trigger": "MainMenu",
+      "tags": "sp_season:august2, sp_premium",
+      "window": "2026-08-14T00:00:00Z | 2027-08-29T23:59:59.999Z",
+      "limits": "capping=999; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "—",
+      "reward": "20 mốc (xem Pass)"
+    },
+    {
+      "name": "No Ads - Pop-up Live",
+      "campaign": "No Ads",
+      "trigger": "HomepageLevelWin, HomepageLevelLoss, Homepage",
+      "tags": "slotID(NoAds), priority(90), minLevel(11)",
+      "window": "2026-07-01T00:00:00Z | 2091-08-07T23:59:59.999Z",
+      "limits": "capping=2; frequency=8; cooldownAfterPurchaseInHours=24000; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "com.b2p.gobbledash2.no_ads_pack",
+      "reward": "Coin ×3000 · NoAds ×1 · Tunnel ×1 · FruitCannon ×1"
+    },
+    {
+      "name": "No Ads - Widget Live",
+      "campaign": "No Ads",
+      "trigger": "HomepageLevelWin, HomepageLevelLoss, Homepage",
+      "tags": "minLevel(7), slotID(NoAds), priority(89)",
+      "window": "2026-05-13T00:00:00Z | 2091-05-13T23:59:59.999Z",
+      "limits": "capping=999; cooldownAfterPurchaseInHours=24000; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "com.b2p.gobbledash2.no_ads_pack",
+      "reward": "Coin ×3000 · NoAds ×1 · Tunnel ×1 · FruitCannon ×1"
+    },
+    {
+      "name": "Season Pass - Free September 1",
+      "campaign": "Battle Pass Free Track",
+      "trigger": "MainMenu",
+      "tags": "sp_free, sp_season:sep1",
+      "window": "2026-08-31T00:00:00Z | 2027-09-13T23:59:59.999Z",
+      "limits": "capping=999; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "—",
+      "reward": "20 mốc (xem Pass)"
+    },
+    {
+      "name": "Season Pass - Free Live",
+      "campaign": "Battle Pass Free Track n2",
+      "trigger": "MainMenu",
+      "tags": "sp_free, sp_season:june",
+      "window": "2026-07-27T00:00:00Z | 2027-08-09T23:59:59.999Z",
+      "limits": "capping=999; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "—",
+      "reward": "20 mốc (xem Pass)"
+    },
+    {
+      "name": "Season Pass - Free August 2",
+      "campaign": "Battle Pass Free Track",
+      "trigger": "MainMenu",
+      "tags": "sp_free, sp_season:august2",
+      "window": "2026-08-14T00:00:00Z | 2027-08-29T23:59:59.999Z",
+      "limits": "capping=999; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "—",
+      "reward": "20 mốc (xem Pass)"
+    },
+    {
+      "name": "Battle Pass KEY October 2",
+      "campaign": "Battle Pass KEY",
+      "trigger": "MainMenu",
+      "tags": "sp_main, sp_season:oct2",
+      "window": "2026-10-12T00:00:00Z | 2026-10-25T23:59:59.999Z",
+      "limits": "capping=999; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "com.b2p.gobbledash2.season_pass_7.99",
+      "reward": "SeasonPass ×1"
+    },
+    {
+      "name": "PO1-Fresh Pick Live",
+      "campaign": "PO1-Low",
+      "trigger": "HomepageLevelWin, HomepageLevelLoss",
+      "tags": "slotID(PO1), minLevel(18), priority(70)",
+      "window": "2026-06-08T00:00:00Z | 2091-07-18T23:59:59.999Z",
+      "limits": "capping=4; frequency=10; day(raw)=[1, 3, 5, 2]",
+      "sku": "com.b2p.gobbledash2.snackydash_offer_4.99",
+      "reward": "Coin ×2800 · Tunnel ×1 · InfinityLife ×1800"
+    },
+    {
+      "name": "OoC #2 (Booster Pop-up)",
+      "campaign": "Out Of Coins",
+      "trigger": "BuyBoosterOutOfCoins",
+      "tags": "slotID(OOC)",
+      "window": "2026-06-11T00:00:00Z | 2091-08-08T23:59:59.999Z",
+      "limits": "capping=999; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "—",
+      "reward": "Small: com.b2p.gobbledash2.ooc2_2500coin_4.99 · Coin ×2500 / Medium: com.b2p.gobbledash2.ooc3_6000coin_9.99 · Coin ×6000 / Large: com.b2p.gobbledash2.ooc4_9500coin_12.99 · Coin ×9500"
+    },
+    {
+      "name": "OoC #1 (Booster Pop-up)",
+      "campaign": "Out Of Coins",
+      "trigger": "BuyBoosterOutOfCoins",
+      "tags": "slotID(OOC)",
+      "window": "2026-05-13T00:00:00Z | 2091-05-13T23:59:59.999Z",
+      "limits": "capping=999; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "—",
+      "reward": "Small: com.b2p.gobbledash2.ooc1_1000coin_2.99 · Coin ×1000 / Medium: com.b2p.gobbledash2.ooc2_2500coin_4.99 · Coin ×2500 / Large: com.b2p.gobbledash2.ooc3_6000coin_9.99 · Coin ×6000"
+    },
+    {
+      "name": "Season Pass - Paid September 1",
+      "campaign": "Battle Pass Premium Track",
+      "trigger": "MainMenu",
+      "tags": "sp_premium, sp_season:sep1",
+      "window": "2026-08-31T00:00:00Z | 2027-09-13T23:59:59.999Z",
+      "limits": "capping=999; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "—",
+      "reward": "20 mốc (xem Pass)"
+    },
+    {
+      "name": "Season Pass - Free October 2",
+      "campaign": "Battle Pass Free Track",
+      "trigger": "MainMenu",
+      "tags": "sp_free, sp_season:oct2",
+      "window": "2026-10-12T00:00:00Z | 2027-09-27T23:59:59.999Z",
+      "limits": "capping=999; day(raw)=[1, 2, 3, 4, 5, 6, 0]",
+      "sku": "—",
+      "reward": "20 mốc (xem Pass)"
+    }
+  ],
+  "campaigns": [
+    {
+      "name": "Battle Pass Free Track",
+      "references": 12,
+      "resolved": 3,
+      "offers": "Season Pass - Free September 1, Season Pass - Free August 2, Season Pass - Free October 2"
+    },
+    {
+      "name": "Battle Pass Free Track n2",
+      "references": 1,
+      "resolved": 1,
+      "offers": "Season Pass - Free Live"
+    },
+    {
+      "name": "Battle Pass KEY",
+      "references": 12,
+      "resolved": 1,
+      "offers": "Battle Pass KEY October 2"
+    },
+    {
+      "name": "Battle Pass KEY n2",
+      "references": 1,
+      "resolved": 0,
+      "offers": "—"
+    },
+    {
+      "name": "Battle Pass Premium Track",
+      "references": 12,
+      "resolved": 3,
+      "offers": "Season Pass - Paid October 2, Season Pass - Paid August 2, Season Pass - Paid September 1"
+    },
+    {
+      "name": "Battle Pass Premium Track n2",
+      "references": 1,
+      "resolved": 1,
+      "offers": "Season Pass - Paid Live"
+    },
+    {
+      "name": "Booster Offer",
+      "references": 8,
+      "resolved": 0,
+      "offers": "—"
+    },
+    {
+      "name": "Buy All",
+      "references": 1,
+      "resolved": 0,
+      "offers": "—"
+    },
+    {
+      "name": "EGP Offer",
+      "references": 1,
+      "resolved": 1,
+      "offers": "Special Offer EGP"
+    },
+    {
+      "name": "No Ads",
+      "references": 4,
+      "resolved": 2,
+      "offers": "No Ads - Pop-up Live, No Ads - Widget Live"
+    },
+    {
+      "name": "Out Of Coins",
+      "references": 3,
+      "resolved": 3,
+      "offers": "OoC #3 (Booster Pop-up), OoC #2 (Booster Pop-up), OoC #1 (Booster Pop-up)"
+    },
+    {
+      "name": "Out Of Lives",
+      "references": 1,
+      "resolved": 0,
+      "offers": "—"
+    },
+    {
+      "name": "PO1-Low",
+      "references": 1,
+      "resolved": 1,
+      "offers": "PO1-Fresh Pick Live"
+    },
+    {
+      "name": "PO2-Medium",
+      "references": 1,
+      "resolved": 0,
+      "offers": "—"
+    },
+    {
+      "name": "PO3-High",
+      "references": 1,
+      "resolved": 1,
+      "offers": "PO3-Golden Harvest Live"
+    },
+    {
+      "name": "Starter Pack",
+      "references": 2,
+      "resolved": 0,
+      "offers": "—"
+    }
+  ],
+  "products": [
+    {
+      "group": "Coins",
+      "name": "CoinsPack1",
+      "sku": "com.b2p.gobbledash2.coins_pack1",
+      "reward": "Coin ×1000"
+    },
+    {
+      "group": "Coins",
+      "name": "CoinsPack2",
+      "sku": "com.b2p.gobbledash2.coins_pack2",
+      "reward": "Coin ×5000"
+    },
+    {
+      "group": "Coins",
+      "name": "CoinsPack3",
+      "sku": "com.b2p.gobbledash2.coins_pack3",
+      "reward": "NoAds ×1 · Coin ×10000"
+    },
+    {
+      "group": "Coins",
+      "name": "CoinsPack4",
+      "sku": "com.b2p.gobbledash2.coins_pack4",
+      "reward": "Coin ×25000 · NoAds ×1"
+    },
+    {
+      "group": "Coins",
+      "name": "CoinsPack5",
+      "sku": "com.b2p.gobbledash2.coins_pack5",
+      "reward": "Coin ×50000 · NoAds ×1"
+    },
+    {
+      "group": "Coins",
+      "name": "CoinsPack6",
+      "sku": "com.b2p.gobbledash2.coins_pack6",
+      "reward": "Coin ×100000 · NoAds ×1"
+    },
+    {
+      "group": "Bundles",
+      "name": "StarterPack",
+      "sku": "com.b2p.gobbledash2.starter_pack",
+      "reward": "InfinityLife ×3600 · Coin ×3000 · Tunnel ×1 · FruitCannon ×1 · Shuffle ×1 · Shrink ×1"
+    },
+    {
+      "group": "Bundles",
+      "name": "NoAds",
+      "sku": "com.b2p.gobbledash2.no_ads",
+      "reward": "NoAds ×1"
+    },
+    {
+      "group": "Bundles",
+      "name": "NoAdsPack",
+      "sku": "com.b2p.gobbledash2.no_ads_pack",
+      "reward": "Tunnel ×1 · FruitCannon ×1 · Coin ×3000 · NoAds ×1"
+    },
+    {
+      "group": "Bundles",
+      "name": "SmallPack",
+      "sku": "com.b2p.gobbledash2.shop_small_bundle",
+      "reward": "Coin ×2500 · InfinityLife ×1800"
+    },
+    {
+      "group": "Bundles",
+      "name": "MediumPack",
+      "sku": "com.b2p.gobbledash2.shop_medium_bundle",
+      "reward": "InfinityLife ×7200 · NoAds ×1 · Tunnel ×2 · FruitCannon ×2 · Coin ×7500"
+    },
+    {
+      "group": "Bundles",
+      "name": "LargePack",
+      "sku": "com.b2p.gobbledash2.shop_large_bundle",
+      "reward": "NoAds ×1 · Tunnel ×4 · FruitCannon ×4 · Shuffle ×4 · Shrink ×4 · Coin ×20000 · InfinityLife ×14400"
+    },
+    {
+      "group": "Bundles",
+      "name": "ExtraLargePack",
+      "sku": "com.b2p.gobbledash2.extra_large_pack",
+      "reward": "NoAds ×1 · Tunnel ×8 · FruitCannon ×8 · Shuffle ×8 · Shrink ×8 · Coin ×40000 · InfinityLife ×28800"
+    },
+    {
+      "group": "Bundles",
+      "name": "XXLPack",
+      "sku": "com.b2p.gobbledash2.xxl_pack",
+      "reward": "NoAds ×1 · Tunnel ×12 · FruitCannon ×12 · Shuffle ×12 · Shrink ×12 · Coin ×90000 · InfinityLife ×86400"
+    },
+    {
+      "group": "ThirdPartyOffers",
+      "name": "StandardEgpOffer",
+      "sku": "com.b2p.gobbledash2.no_egp_offer",
+      "reward": "Coin ×1500 · Tunnel ×1 · FruitCannon ×1 · Shuffle ×1 · Shrink ×1 · InfinityLife ×1800"
+    }
+  ]
+}
